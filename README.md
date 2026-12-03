@@ -57,7 +57,7 @@ TIME_WINDOW = 60
 
 ## Résultats
 
-Taux de détection de 100% sur les 7 scénarios d'attaques testés. 
+Taux de détection de 100% sur les 5 scénarios d'attaques testés. 
 Deux études de cas d'investigation menées sur les alertes réellement 
 générées (campagne d'injection SQL, tentative de DNS Spoofing).
 
